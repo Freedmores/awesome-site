@@ -1,2 +1,2 @@
 # awesome-site
-This is toy website deployemnt example
+This is toy website deployment example for teaching purposes
